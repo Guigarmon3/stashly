@@ -4,6 +4,8 @@ Wishlist editorial para guardar los productos que quieres comprar, organizarlos 
 
 **App:** [stashly.guigarmon3.workers.dev](https://stashly.guigarmon3.workers.dev/)
 
+![Stashly — portada](docs/preview.png)
+
 ## Qué es
 
 Stashly es una aplicación web para reunir en un solo lugar todo lo que te gusta o necesitas comprar. Pegas la URL de un producto y la app extrae su título, imagen, precio y tienda; después lo organizas en carpetas, lo marcas como favorito o comprado y sigues su precio a lo largo del tiempo.
