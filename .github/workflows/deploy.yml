@@ -88,10 +88,10 @@ jobs:
           touch site/.nojekyll
 
       - name: Configura Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Sube el artefacto
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
@@ -104,4 +104,4 @@ jobs:
     steps:
       - name: Publica
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
